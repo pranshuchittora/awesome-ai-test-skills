@@ -41,6 +41,7 @@ git clone https://github.com/omkamal/pypict-claude-skill ~/.claude/skills/pypict
 |-------|------|-------|------|------|
 | [webapp-testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) | Anthropic 官方 | 95k+ | Playwright 驱动的 Web 应用自动化测试，截图、日志、UI 验证 | `anthropics/skills` |
 | [playwright-skill](https://github.com/lackeyjb/playwright-skill) | lackeyjb | 2k+ | 可见浏览器模式，Claude 自主编写并执行 Playwright 自动化脚本 | `lackeyjb/playwright-skill` |
+| [agent-qa skills](https://github.com/vostride/agent-qa/tree/main/skills) | Vostride | 764 | 自然语言 Web/移动端 QA 测试编写、失败调试和结果分流 Skills | `vostride/agent-qa/skills` |
 
 ### 🔢 Test Case Generation
 
